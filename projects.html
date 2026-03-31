@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проєкти учнів</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Додаткові стилі лише для цієї сторінки */
+    .projects-page {
+      background: white;
+      margin: 40px auto;
+      padding: 36px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      animation: fadeUp 0.8s ease;
+      max-width: 1100px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .project-card {
+      background: #fbffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeIn 0.9s ease both;
+    }
+
+    .project-card:nth-child(2) { animation-delay: 0.2s; }
+    .project-card:nth-child(3) { animation-delay: 0.4s; }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .project-card h3 {
+      margin: 14px 16px 6px;
+      color: var(--text);
+    }
+
+    .project-card p {
+      margin: 0 16px 16px;
+      color: #064a48;
+      line-height: 1.5;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Шапка сайту -->
+  <header>
+    <nav class="container">
+      <a href="index.html" class="brand">
+        <img src="image/logo.png" alt="logo">
+        <span>Інформатика</span>
+      </a>
+
+    <ul class="menu">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="news.html">Новини</a></li>
+      <li><a href="materials.html">Матеріали</a></li>
+      <li><a href="projects.html"class="active">Проєкти</a></li>
+      <li><a href="olympiads.html">Олімпіади</a></li>
+      <li><a href="practice.html">Практика</a></li>
+      <li><a href="contacts.html">Про викладача</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Основна частина -->
+  <main>
+    <section class="projects-page">
+      <h1>Проєкти учнів</h1>
+      <p class="intro">Найкращі учнівські роботи з програмування, веб-розробки та 3D-моделювання.</p>
+
+      <div class="projects-grid">
+        
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80" alt="Сайт про екологію">
+          <h3>Сайт про екологію</h3>
+          <p>Створено у 8-Б класі на основі HTML і CSS. Проєкт присвячений збереженню природи та відповідальному споживанню.</p>
+        </div>
+
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=800&q=80" alt="Python Game Runner">
+          <h3>Python Game “Runner”</h3>
+          <p>Проста гра, розроблена учнем 9-А класу з використанням бібліотеки <b>Turtle</b>. Гравець уникає перешкод і набирає очки.</p>
+        </div>
+
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="3D модель будинку">
+          <h3>3D-модель будинку</h3>
+          <p>Проєкт створено у <b>Tinkercad</b> — робота учня 7-А класу. Будинок виконано з дотриманням пропорцій і деталізацією ландшафту.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer>
+    © 2025 Інформатика
+  </footer>
+
+</body>
+</html>

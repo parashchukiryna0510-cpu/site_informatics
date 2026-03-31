@@ -1,0 +1,92 @@
+/* materials.css — локальні стилі для сторінки Матеріали */
+
+/* --- основні змінні (підстраховка, якщо в style.css чогось немає) --- */
+:root {
+  --main: #65AAA7;
+  --bg: #EAF7F6;
+  --text: #003333;
+  --radius: 12px;
+  --shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* забезпечуємо, що контейнер герою центрує текст (оверайд якщо треба) */
+main.container.hero {
+  text-align: center;
+  padding: 36px 18px;
+  background: transparent;
+}
+
+/* зменшений логотип (перекликається з твоїм style.css, але тут підстраховка) */
+.brand img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  margin-right: 10px;
+}
+
+/* ===== СТОВПЧИК КНОПОК ===== */
+.materials-list {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start;
+  gap: 14px;
+  margin: 30px auto 10px auto;
+  width: 100%;
+  max-width: 520px; /* обмежуємо ширину блоку з кнопками */
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+/* Кнопки — специфічніше, щоб перекрити глобальні .btn, .link тощо */
+.materials-list .materials-btn {
+  display: inline-block !important;
+  width: 100% !important;         /* займає всю доступну ширину контейнера */
+  text-align: center !important;
+  padding: 14px 18px !important;
+  background-color: var(--main) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+  border-radius: calc(var(--radius) - 2px) !important;
+  box-shadow: var(--shadow) !important;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease !important;
+  border: none !important;
+  outline: none !important;
+}
+
+/* hover / focus */
+.materials-list .materials-btn:hover,
+.materials-list .materials-btn:focus {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 12px 26px rgba(101,170,167,0.18) !important;
+  background-color: #4b8f8c !important;
+}
+
+/* маленький відступ під заголовком секції */
+.section > h2 {
+  margin-top: 6px;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+/* адаптив — звужуємо кнопку на дуже маленьких екранах */
+@media (max-width: 420px) {
+  .materials-list {
+    padding: 0 18px;
+    max-width: 420px;
+  }
+  .materials-list .materials-btn {
+    padding: 12px 14px !important;
+    font-size: 0.95rem;
+  }
+}
+
+/* Візуально приховати h2 якщо хотіла (доступність збережена через visually-hidden) */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}

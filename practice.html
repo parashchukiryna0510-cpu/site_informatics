@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практика</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .hero-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #4CAF50;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+
+    .photo {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a href="index.html" class="brand">
+      <img src="image/logo.png">
+      <span>Інформатика</span>
+    </a>
+
+    <ul class="menu">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="news.html">Новини</a></li>
+      <li><a href="materials.html">Матеріали</a></li>
+      <li><a href="projects.html">Проєкти</a></li>
+      <li><a href="olympiads.html">Олімпіади</a></li>
+      <li><a href="practice.html" class="active">Практика</a></li>
+      <li><a href="contacts.html">Про викладача</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+
+  <h1 class="hero-title"> Практика в ЗЗСО </h1>
+
+  <!-- 🔹 Загальна інформація -->
+  <section class="cards">
+    <div class="card">
+      <h3>📍 База практики</h3>
+      <p><b>КЗ "Вінницький ліцей №26 імені Героя України Дмитра Майбороди"</b></p>
+    </div>
+
+    <div class="card">
+      <h3>📅 Термін</h3>
+      <p><b>[23.02.2026 — 22.03.2026]</b></p>
+    </div>
+
+    <div class="card">
+      <h3>🎓 Спеціальність</h3>
+      <p><b>015.39 Професійна освіта (Цифрові технології)</b></p>
+    </div>
+  </section>
+
+<section>
+  <h2>💬 Мій досвід проходження практики</h2>
+  <div class="card">
+    <p>
+      Педагогічна практика стала важливим етапом мого професійного становлення.
+      Під час її проходження я мала можливість застосувати теоретичні знання на практиці,
+      спробувати себе у ролі викладача та отримати цінний досвід роботи з учнями.
+    </p>
+    <p>
+      Особливо цінним було проведення власних занять, взаємодія з учнями та
+      використання сучасних цифрових технологій у навчальному процесі.
+      Практика допомогла краще зрозуміти специфіку педагогічної діяльності
+      та сформувати ключові професійні компетентності.
+    </p>
+  </div>
+</section>
+
+  <!-- 🔹 Виконана робота -->
+  <section>
+    <h2>📚 Виконана робота</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>👩‍🏫 Уроки</h4>
+        <p>Проведено 16 уроків з інформатики</p>
+      </div>
+
+      <div class="card">
+        <h4>📝 Конспекти</h4>
+        <p>Розроблено плани-конспекти занять</p>
+      </div>
+
+      <div class="card">
+        <h4>🔍 Аналіз</h4>
+        <p>Проведено аналіз уроків викладачів</p>
+      </div>
+
+      <div class="card">
+        <h4>🎯 Діяльність</h4>
+        <p>Проведення виховних годин</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Конспекти -->
+  <section>
+    <h2>📝 Плани-конспекти</h2>
+    <a href="files/lesson1.pdf" class="btn"target="_blank">Урок 1</a>
+    <a href="files/lesson2.pdf" class="btn"target="_blank">Урок 2</a>
+    <a href="files/lesson3.pdf" class="btn"target="_blank">Урок 3</a>
+    <a href="files/lesson4.pdf" class="btn"target="_blank">Урок 4</a>
+  </section>
+
+  <!-- 🔹 Аналіз -->
+  <section>
+    <h2>🔍 Аналіз занять</h2>
+    <p>
+      Під час практики було проведено аналіз уроків викладачів інформатики.
+      Оцінювались методи навчання, структура уроку та взаємодія з учнями.
+    </p>
+  </section>
+
+<section>
+  <h2>📅 Календарні плани (Морзе)</h2>
+
+  <a href="files/morse7.pdf" class="btn" target="_blank">
+    7 клас
+  </a>
+
+  <a href="files/morse9.pdf" class="btn" target="_blank">
+    9 клас
+  </a>
+</section>
+
+  <!-- 🔹 Фото -->
+<section>
+  <h2>📸 Фото з практики</h2>
+
+  <div class="photo-gallery">
+    <img src="image/practice1.jpg">
+    <img src="image/practice2.jpg">
+    <img src="image/practice3.jpg">
+    <img src="image/practice4.jpg">
+    <img src="image/practice5.jpg">
+  </div>
+</section>
+
+<!-- 🔹 Модальне вікно -->
+<div id="modal" class="modal" onclick="closeModal()">
+  <img id="modal-img">
+</div>
+
+  <!-- 🔹 Висновок -->
+  <section>
+    <h2>📊 Висновок</h2>
+    <div class="card">
+      <p>
+        Під час практики були сформовані професійні компетентності викладача,
+        удосконалені навички проведення уроків та використання цифрових технологій.
+        Практика стала важливим етапом професійного становлення.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2025 Інформатика | Автор: Паращук Ірина Віталіївна
+</footer>
+
+</body>
+</html>

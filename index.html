@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Інформатика — Головна</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🔹 Верхнє меню -->
+  <header>
+    <nav class="container">
+      <a href="index.html" class="brand">
+        <img src="image/logo.png" alt="Логотип">
+        <span>Інформатика</span>
+      </a>
+
+      <button class="menu-toggle" onclick="document.querySelector('.menu').classList.toggle('show')">
+        ☰ Меню
+      </button>
+
+    <ul class="menu">
+      <li><a href="index.html"class="active">Головна</a></li>
+      <li><a href="news.html">Новини</a></li>
+      <li><a href="materials.html">Матеріали</a></li>
+      <li><a href="projects.html">Проєкти</a></li>
+      <li><a href="olympiads.html">Олімпіади</a></li>
+      <li><a href="practice.html">Практика</a></li>
+      <li><a href="contacts.html">Про викладача</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- 🔹 Основний контент -->
+  <main class="container hero">
+    <h1>Ласкаво прошу на сайт «Інформатика»!</h1>
+    <p class="note">Цей сайт створено для учнів, батьків та всіх, хто цікавиться сучасними ІТ-технологіями, програмуванням і цифровою грамотністю.</p>
+
+    <!-- 🔸 Цитата дня -->
+    <section class="section">
+      <h2>💬 Цитата дня</h2>
+      <div class="note" id="quote"></div>
+    </section>
+
+    <!-- 🔸 Цікаві факти -->
+    <section class="section">
+      <h2>💡 Цікаві факти про ІТ</h2>
+      <ul id="facts" class="advice-list"></ul>
+    </section>
+
+    <!-- 🔸 Новини -->
+    <section class="section">
+      <h2>📰 Оголошення / Новини</h2>
+      <div class="grid">
+        <div class="resource-card">
+          <h4>Контрольна з алгоритмів у 9-Б класі — 25 жовтня</h4>
+          <p>Підготуйтесь за темами “Сортування” та “Розгалуження”.</p>
+          <a href="news.html" class="btn small">Детальніше</a>
+        </div>
+        <div class="resource-card">
+          <h4>Починаємо підготовку до Всеукраїнської олімпіади</h4>
+          <p>Запрошуємо учнів 7–11 класів до участі у тренуваннях.</p>
+          <a href="olympiads.html" class="btn small">Дізнатись більше</a>
+        </div>
+        <div class="resource-card">
+          <h4>Нові матеріали з HTML</h4>
+          <p>Додані нові завдання та конспекти у розділі «Самостійна робота».</p>
+          <a href="materials.html" class="btn small">Перейти</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔸 Проєкти учнів -->
+   <section class="projects-preview">
+  <h2>🚀 Учнівські проєкти</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="icon-circle">
+        🏫
+      </div>
+      <h3>Сайт “Сайт про екологію”</h3>
+      <p>Створено у 8-Б класі на основі HTML і CSS. Проєкт присвячений збереженню природи та відповідальному споживанню.</p>
+      <a href="projects.html" class="btn">Переглянути</a>
+    </div>
+
+    <div class="project-card">
+      <div class="icon-circle">
+        🪐
+      </div>
+      <h3>Гра на Scratch Python Game “Runner”</h3>
+      <p>Проста гра, розроблена учнем 9-А класу з використанням бібліотеки Turtle. Гравець уникає перешкод і набирає очки.
+</p>
+      <a href="projects.html" class="btn">Переглянути</a>
+    </div>
+
+    <div class="project-card">
+      <div class="icon-circle">
+        🤖
+      </div>
+      <h3>3D-модель будинку</h3>
+      <p>Проєкт створено у Tinkercad — робота учня 7-А класу. Будинок виконано з дотриманням пропорцій і деталізацією ландшафту.</p>
+      <a href="projects.html" class="btn">Переглянути</a>
+    </div>
+
+  </div>
+</section>
+
+    <!-- 🔸 Про викладача -->
+    <section class="section">
+      <h2>👩‍🏫 Про викладача</h2>
+      <div class="teacher-card">
+        <img src="image/teacher.jpg" alt="Ірина Віталіївна">
+        <h3>Паращук Ірина Віталіївна</h3>
+        <p>Викладач інформатики, педагог-ентузіаст. Вірю, що навчання — це подорож, а не пункт призначення.</p>
+        <a href="contacts.html" class="btn small">Дізнатися більше</a>
+      </div>
+    </section>
+
+    <!-- 🔸 Статистика -->
+    <section class="section">
+      <h2>📊 Досягнення сайту</h2>
+      <ul class="prep-list">
+        <li>Проєктів учнів: <b>42</b></li>
+        <li>Конспектів і матеріалів: <b>85</b></li>
+        <li>Участей у конкурсах: <b>15</b></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Інформатика | Автор: Паращук Ірина Віталіївна
+  </footer>
+
+  <!-- 🔹 Скрипт для цитати та фактів -->
+  <script>
+    const quotes = [
+      "«Справжня освіта — це не запам’ятовування фактів, а тренування розуму думати.» — Альберт Ейнштейн",
+      "«Не бійтеся помилок — без них не буде відкриттів.» — Річард Фейнман",
+      "«Майбутнє належить тим, хто сьогодні готується до нього.» — Малькольм Ікс"
+    ];
+    const facts = [
+      "Перший комп’ютер важив понад 27 тонн!",
+      "Мова програмування Python названа на честь комедійного шоу «Monty Python».",
+      "У 1992 році з’явився перший смайлик у форматі емодзі 🙂",
+      "Перший вебсайт досі працює — info.cern.ch.",
+      "Google спочатку називався BackRub."
+    ];
+    document.getElementById("quote").innerText = quotes[Math.floor(Math.random() * quotes.length)];
+    const factsList = document.getElementById("facts");
+    facts.sort(() => 0.5 - Math.random()).slice(0, 3).forEach(f => {
+      const li = document.createElement("li");
+      li.textContent = f;
+      factsList.appendChild(li);
+    });
+  </script>
+</body>
+</html>
